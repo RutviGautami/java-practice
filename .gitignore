@@ -1,0 +1,9 @@
+*.class
+*.dat
+*.bin
+out_classes/
+students_*.txt
+file1.txt
+file2.txt
+.DS_Store
+Thumbs.db
